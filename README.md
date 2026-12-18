@@ -145,8 +145,3 @@ hand-gesture-desktop-control/
 ├── README.md
 └── .gitignore
 ```
-
-## References
-
-- Zhang, F., Bazarevsky, V., Vakunov, A., Tkachenka, A., Sung, G., Chang, C.-L., & Grundmann, M. (2020). *MediaPipe Hands: On-device real-time hand tracking*. arXiv:2006.10214.
-- Sembiring, J., Susilowati, V., Reinard, V., & Wulandari, M. (2023). Evaluasi jarak deteksi antara gestur tangan dan kamera webcam dengan metode MediaPipe. *Jurnal INTRO (Informatika dan Teknik Elektro), 2*(2).
