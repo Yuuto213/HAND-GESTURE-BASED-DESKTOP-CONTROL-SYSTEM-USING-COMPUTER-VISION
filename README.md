@@ -119,7 +119,7 @@ Tunable constants are at the top of `gesture_desktop_control_v2.py`:
 
 - Use bright, even lighting. Avoid strong light (a window) behind you. Good light also reduces motion blur, which is a common cause of lost tracking.
 - Keep your palm facing the camera and avoid overlapping fingers.
-- Keep a moderate distance. A hand that is too close gets cropped by the frame; one that is too far gives coarse landmarks. As a reference, Sembiring et al. (2023) report that all tested gestures were detected from 20 cm to 290 cm with a webcam and MediaPipe, and none at 5 and 10 cm.
+- Keep a moderate distance. A hand that is too close gets cropped by the frame; one that is too far gives coarse landmarks.
 - If the FPS is stuck at about 30, the webcam or its driver is usually the limit (not the program). Better lighting often helps, because the camera shortens the exposure time and can raise its frame rate.
 - Lowering `min_tracking_confidence` and using `model_complexity=0` in the `Hands(...)` call can keep tracking more stable during fast movements, at some cost in accuracy.
 
